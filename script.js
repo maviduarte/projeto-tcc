@@ -1,3 +1,4 @@
+
 function viewTab(id) {
     document.querySelectorAll('.tab')
         .forEach(tab => tab.classList.remove('active'));
@@ -10,3 +11,10 @@ function viewTab(id) {
 
     event.target.classList.add('active');
 }
+
+let Ação;
+let Reação;
+
+Ação.create(Reação);
+
+
