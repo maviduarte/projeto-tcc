@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Repertório</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <header>
+        <h1 class="menu">≡</h1>
+        <h1>Repertório</h1>
+    </header>
+    <main class="container">
+        <section class="nav-tab">
+            <button class="tab active" onclick="viewTab('msc')">
+                Músicas
+            </button>
+            <button class="tab" onclick="viewTab('plt')">
+                Playlist
+            </button>
+            <button class="tab" onclick="viewTab('art')">
+                Artistas
+            </button>
+        </section>
+
+        <section class="contents">
+            <div id="msc" class="content active">
+                <p>Suas Músicas...</p>
+                <div class="add">+</div>
+            </div>
+            <div id="plt" class="content">
+                <p>Suas Playlists...</p>
+                <div class="add">+</div>
+            </div>
+            <div id="art" class="content">
+                <p>Seus Artistas...</p>
+                <div class="add">+</div>
+            </div>
+        </section>
+    </main>
+
+    <nav class="nav-bar">
+        <a class="home" href="index.html">Início</a>
+        <a class="scale" href="scale.html">Escalas</a>
+        <a class="repert" href="repertory.html">Repertório</a>
+    </nav>
+</body>
+
+</html>

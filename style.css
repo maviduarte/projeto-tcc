@@ -1,0 +1,156 @@
+/* Geral */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --c1: rgb(124, 43, 255);
+    --c2: rgb(248, 244, 255);
+    --c3: rgb(17, 20, 29);
+    --c4: rgb(131, 43, 255);
+    --c5: rgb(91, 157, 255);
+    --c6: rgba(124, 43, 255, 0.541);
+    --c7: rgb(128, 128, 128);
+    --c8: rgb(21, 26, 41);
+    --c9: rgb(29, 65, 173);
+    --c10: rgb(36, 79, 207);
+}
+
+body{
+    min-height: 100vh;
+    position: relative;
+    background-color: var(--c3);
+    color: var(--c2);
+    font-family:  Calibri;
+}
+
+header{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--c3);
+    padding: 10px;
+    width: 100dvw;
+    position: fixed;
+    height: clamp(50px, 3dvw, 55px);
+    top: 0;
+    color: var(--c4);
+}
+.menu {
+    cursor: pointer;
+}
+
+main{
+    padding: 10px;
+    margin-top: clamp(50px, 3dvw, 55px);
+    display: grid;
+    gap: 10px;
+}
+
+/* Index */
+.topper{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.infos{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+    width: 100%;
+    overflow-x: scroll;
+}
+
+.child{
+    width: clamp(270px, 70dvw,400px);
+    height: clamp(60px, 60dvh, 70px);
+    border-radius: 10px;
+    background-color: var(--c1);
+}
+
+.nav-bar{
+    position: fixed;
+    z-index: 2;
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    bottom: 0px;
+    left: 0px;
+    width: 100dvw;
+    height: 50px;
+    background-color: var(--c1);
+}
+
+a{
+    color: var(--c2);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.inp{
+    color: var(--c5);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Escalas / Repertorio */
+.nav-tab {
+    width: 400px;
+    background: var(--c8);
+    border-radius: 20px;
+    display: flex;
+    padding: 5px;
+    margin: 30px auto;
+}
+
+.tab {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: var(--c7);
+    border-radius: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-size: 16px;
+}
+.tab.active {
+    background: var(--c6);
+    color: var(--2);
+}
+
+.content {
+    display: none;
+    text-align: center;
+    margin-top: 30px;
+}
+.content.active {
+    display: block;
+}
+
+.add{
+    color: var(--c2);
+    font-size: 25px;
+    background: var(--c9);
+    width: 60px;
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 40px;
+    right: 20px;
+    padding: 12px;
+    margin: 30px auto;
+    border-radius: 10px;
+    cursor: pointer;
+    z-index: 1000;
+}
+
+.add:hover {
+    background: var(--c10);
+}
