@@ -16,6 +16,11 @@
     --c8: rgb(21, 26, 41);
     --c9: rgb(29, 65, 173);
     --c10: rgb(36, 79, 207);
+    --c11: rgba(242, 232, 255, 0.713);
+}
+
+::-webkit-scrollbar{
+    background-color: var(--c3);
 }
 
 body{
@@ -36,7 +41,7 @@ header{
     position: fixed;
     height: clamp(50px, 3dvw, 55px);
     top: 0;
-    color: var(--c4);
+    color: var(--c2);
 }
 .menu {
     cursor: pointer;
@@ -47,6 +52,9 @@ main{
     margin-top: clamp(50px, 3dvw, 55px);
     display: grid;
     gap: 10px;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
 }
 
 /* Index */
@@ -66,10 +74,55 @@ main{
 }
 
 .child{
-    width: clamp(270px, 70dvw,400px);
-    height: clamp(60px, 60dvh, 70px);
+    width: clamp(270px, 80%,320px);
+    height: clamp(85px, 20dvw, 90px);
     border-radius: 10px;
     background-color: var(--c1);
+    padding: 10px;
+}
+
+.sec{
+    width: clamp(300px, 40dvw, 400px);
+}
+
+.minister{
+    display: flex;
+    align-items: center;
+
+    & .left{
+        width: 50px;
+        height: 50px;
+        border-radius: 10px;
+        background-color: var(--c2);
+    }
+
+    & .right{
+        width: calc(100% - 50px);
+        padding-left: 10px;
+
+        p, h2{
+            width: 100%;
+            overflow: hidden;
+            text-wrap: inherit;
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        
+        & .desc{
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            & .elements{
+                min-width: 30%;
+                display: flex;
+                color: var(--c11);
+                gap: 2px;
+                align-items: center;
+            }
+        }
+    }
+
 }
 
 .nav-bar{
@@ -99,13 +152,13 @@ a{
 }
 
 /* Escalas / Repertorio */
-.nav-tab {
-    width: 400px;
+.nav-tab{
+    width: clamp(300px, 40dvw, 400px);
     background: var(--c8);
     border-radius: 20px;
     display: flex;
     padding: 5px;
-    margin: 30px auto;
+    margin: clamp(5px, 2dvw, 30px) auto;
 }
 
 .tab {
